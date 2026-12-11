@@ -1,0 +1,85 @@
+﻿set,method,slot,ko,f1
+handwritten,rule,people,사람 상대,0.7619047619047619
+handwritten,rule,hours,근무시간,0.9230769230769231
+handwritten,rule,stability,고용 안정,0.7272727272727273
+handwritten,rule,growth,발전 가능성,0.9090909090909091
+handwritten,rule,wage,연봉,0.8333333333333334
+handwritten,rule,emotional,감정노동,0.8888888888888888
+handwritten,rule,creativity,창의성,0.8
+handwritten,rule,analysis,분석·수리,0.8333333333333334
+handwritten,rule,leadership,리더십,0.4444444444444444
+handwritten,rule,independence,독립성,0.5
+handwritten,rule,tech,IT·기술,0.875
+handwritten,rule,arts,예술·디자인,1.0
+handwritten,rule,care,돌봄·도움,0.8
+handwritten,rule,hands_on,현장·손기술,0.6666666666666666
+handwritten,finetuned,people,사람 상대,0.8695652173913043
+handwritten,finetuned,hours,근무시간,0.8
+handwritten,finetuned,stability,고용 안정,1.0
+handwritten,finetuned,growth,발전 가능성,0.8
+handwritten,finetuned,wage,연봉,0.9629629629629629
+handwritten,finetuned,emotional,감정노동,0.8333333333333334
+handwritten,finetuned,creativity,창의성,0.8
+handwritten,finetuned,analysis,분석·수리,1.0
+handwritten,finetuned,leadership,리더십,0.6666666666666666
+handwritten,finetuned,independence,독립성,0.8
+handwritten,finetuned,tech,IT·기술,0.8235294117647058
+handwritten,finetuned,arts,예술·디자인,1.0
+handwritten,finetuned,care,돌봄·도움,0.9333333333333333
+handwritten,finetuned,hands_on,현장·손기술,0.625
+handwritten,llm:gemini-3.5-flash-lite,people,사람 상대,0.7407407407407407
+handwritten,llm:gemini-3.5-flash-lite,hours,근무시간,0.2857142857142857
+handwritten,llm:gemini-3.5-flash-lite,stability,고용 안정,1.0
+handwritten,llm:gemini-3.5-flash-lite,growth,발전 가능성,0.9090909090909091
+handwritten,llm:gemini-3.5-flash-lite,wage,연봉,1.0
+handwritten,llm:gemini-3.5-flash-lite,emotional,감정노동,1.0
+handwritten,llm:gemini-3.5-flash-lite,creativity,창의성,0.7142857142857143
+handwritten,llm:gemini-3.5-flash-lite,analysis,분석·수리,1.0
+handwritten,llm:gemini-3.5-flash-lite,leadership,리더십,1.0
+handwritten,llm:gemini-3.5-flash-lite,independence,독립성,1.0
+handwritten,llm:gemini-3.5-flash-lite,tech,IT·기술,0.875
+handwritten,llm:gemini-3.5-flash-lite,arts,예술·디자인,1.0
+handwritten,llm:gemini-3.5-flash-lite,care,돌봄·도움,1.0
+handwritten,llm:gemini-3.5-flash-lite,hands_on,현장·손기술,0.9411764705882353
+synth_test,rule,people,사람 상대,0.7692307692307693
+synth_test,rule,hours,근무시간,0.5789473684210527
+synth_test,rule,stability,고용 안정,0.7663551401869159
+synth_test,rule,growth,발전 가능성,0.963855421686747
+synth_test,rule,wage,연봉,0.7636363636363637
+synth_test,rule,emotional,감정노동,0.9230769230769231
+synth_test,rule,creativity,창의성,0.7008547008547008
+synth_test,rule,analysis,분석·수리,0.6837606837606838
+synth_test,rule,leadership,리더십,0.6336633663366337
+synth_test,rule,independence,독립성,0.7333333333333333
+synth_test,rule,tech,IT·기술,0.796875
+synth_test,rule,arts,예술·디자인,0.5161290322580645
+synth_test,rule,care,돌봄·도움,0.5294117647058824
+synth_test,rule,hands_on,현장·손기술,0.49586776859504134
+synth_test,finetuned,people,사람 상대,0.9047619047619048
+synth_test,finetuned,hours,근무시간,0.7326732673267327
+synth_test,finetuned,stability,고용 안정,0.8833333333333333
+synth_test,finetuned,growth,발전 가능성,0.9382716049382716
+synth_test,finetuned,wage,연봉,0.9846153846153847
+synth_test,finetuned,emotional,감정노동,0.9655172413793104
+synth_test,finetuned,creativity,창의성,0.8793103448275862
+synth_test,finetuned,analysis,분석·수리,0.9298245614035088
+synth_test,finetuned,leadership,리더십,0.9158878504672897
+synth_test,finetuned,independence,독립성,0.8648648648648649
+synth_test,finetuned,tech,IT·기술,0.9545454545454546
+synth_test,finetuned,arts,예술·디자인,0.7157894736842105
+synth_test,finetuned,care,돌봄·도움,0.8907563025210085
+synth_test,finetuned,hands_on,현장·손기술,0.954954954954955
+synth_test,llm:gemini-3.5-flash-lite,people,사람 상대,0.7320261437908496
+synth_test,llm:gemini-3.5-flash-lite,hours,근무시간,0.9142857142857143
+synth_test,llm:gemini-3.5-flash-lite,stability,고용 안정,0.9026548672566371
+synth_test,llm:gemini-3.5-flash-lite,growth,발전 가능성,0.9761904761904762
+synth_test,llm:gemini-3.5-flash-lite,wage,연봉,0.9846153846153847
+synth_test,llm:gemini-3.5-flash-lite,emotional,감정노동,0.8470588235294118
+synth_test,llm:gemini-3.5-flash-lite,creativity,창의성,0.8307692307692308
+synth_test,llm:gemini-3.5-flash-lite,analysis,분석·수리,1.0
+synth_test,llm:gemini-3.5-flash-lite,leadership,리더십,0.9649122807017544
+synth_test,llm:gemini-3.5-flash-lite,independence,독립성,0.717391304347826
+synth_test,llm:gemini-3.5-flash-lite,tech,IT·기술,0.9923664122137404
+synth_test,llm:gemini-3.5-flash-lite,arts,예술·디자인,0.9690721649484536
+synth_test,llm:gemini-3.5-flash-lite,care,돌봄·도움,0.9833333333333333
+synth_test,llm:gemini-3.5-flash-lite,hands_on,현장·손기술,0.9230769230769231

@@ -1,0 +1,65 @@
+{"method": "rule", "text": "손님 응대하다가 멘탈 나가는 건 이제 그만하고 싶어요", "diff(gold,pred)": {"emotional": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "코딩은 자신 있는데 사람 상대는 진짜 못하겠음", "diff(gold,pred)": {"people": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "그림 그리는 게 제일 좋아요. 돈은 많이 못 벌어도 괜찮아요", "diff(gold,pred)": {"wage": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "몸 쓰는 일이 체질이에요. 사무실에 앉아 있으면 답답해요", "diff(gold,pred)": {"hands_on": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "숫자 보는 거 질색. 말로 먹고사는 일 추천 좀", "diff(gold,pred)": {"people": [1, 0], "analysis": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "월 400은 벌고 싶고 앞으로 AI한테 안 밀릴 직업이요", "diff(gold,pred)": {"tech": [0, 1]}, "wage(gold,pred)": [4800, 4800]}
+{"method": "rule", "text": "누가 시키는 대로만 하는 건 싫고 내가 알아서 하는 일", "diff(gold,pred)": {"independence": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "리더 같은 건 부담스럽고 그냥 맡은 일 조용히 하고 싶어요", "diff(gold,pred)": {"people": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "아픈 사람 돌보는 일 하고 싶은데 밤샘 근무는 피하고 싶어", "diff(gold,pred)": {"hours": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "팀 이끌면서 큰 프로젝트 굴려보고 싶음. 돈도 많이 벌고", "diff(gold,pred)": {"leadership": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "디자인 감각 살리면서 간섭 덜 받는 일", "diff(gold,pred)": {"independence": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "진상 고객 없는 일이면 뭐든 좋아요ㅠㅠ", "diff(gold,pred)": {"people": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "프리랜서도 상관없으니까 창의적인 일", "diff(gold,pred)": {"stability": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "남들 앞에서 발표하고 설득하는 게 재밌어요", "diff(gold,pred)": {"people": [1, 0], "leadership": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "어르신들 돕는 복지 쪽 일, 사무실보다 현장이 좋아요", "diff(gold,pred)": {"hands_on": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "지시받는 게 편해요 결정하는 건 부담스럽고", "diff(gold,pred)": {"leadership": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "애들은 별로 안 좋아해요. 돈 잘 버는 전문직", "diff(gold,pred)": {"care": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "한 달에 250만 원 이상이면 되고 사람 상대 적은 일", "diff(gold,pred)": {"wage": [1, 0]}, "wage(gold,pred)": [3000, null]}
+{"method": "rule", "text": "창의력보다는 꼼꼼하게 정해진 절차 따르는 일", "diff(gold,pred)": {"creativity": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "사장님처럼 내가 결정하고 책임지는 자리", "diff(gold,pred)": {"independence": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "돈 욕심은 없어요 그냥 사람들 도우면서 살고 싶어요", "diff(gold,pred)": {"wage": [-1, 0], "care": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "기계치인데 손재주는 좀 있어요", "diff(gold,pred)": {"hands_on": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "안정성은 별로 안 따지고 전망 좋은 쪽", "diff(gold,pred)": {"stability": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "팀장 같은 건 싫고 기술 전문가로 크고 싶어요", "diff(gold,pred)": {"growth": [1, 0], "leadership": [-1, 1], "tech": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "rule", "text": "새로운 아이디어로 앱이나 게임 만드는 일", "diff(gold,pred)": {"hands_on": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "코딩은 자신 있는데 사람 상대는 진짜 못하겠음", "diff(gold,pred)": {"emotional": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "몸 쓰는 일이 체질이에요. 사무실에 앉아 있으면 답답해요", "diff(gold,pred)": {"hands_on": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "숫자 보는 거 질색. 말로 먹고사는 일 추천 좀", "diff(gold,pred)": {"people": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "월 400은 벌고 싶고 앞으로 AI한테 안 밀릴 직업이요", "diff(gold,pred)": {"growth": [1, 0]}, "wage(gold,pred)": [4800, 4800]}
+{"method": "finetuned", "text": "누가 시키는 대로만 하는 건 싫고 내가 알아서 하는 일", "diff(gold,pred)": {"independence": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "매일 똑같은 루틴이 오히려 편해요", "diff(gold,pred)": {"creativity": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "기계 만지고 고치는 거 좋아하는데 전망 있는 분야였으면", "diff(gold,pred)": {"tech": [0, 1], "hands_on": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "연봉 3500 넘고 혼자 일하는 시간이 많은 직업", "diff(gold,pred)": {"hours": [0, -1]}, "wage(gold,pred)": [3500, 3500]}
+{"method": "finetuned", "text": "야근해도 괜찮으니까 돈 많이 주는 데", "diff(gold,pred)": {"hours": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "남들 앞에서 발표하고 설득하는 게 재밌어요", "diff(gold,pred)": {"creativity": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "어르신들 돕는 복지 쪽 일, 사무실보다 현장이 좋아요", "diff(gold,pred)": {"hands_on": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "지시받는 게 편해요 결정하는 건 부담스럽고", "diff(gold,pred)": {"leadership": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "통계랑 논리적인 문제 푸는 거 좋아하는 내향인", "diff(gold,pred)": {"people": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "애들은 별로 안 좋아해요. 돈 잘 버는 전문직", "diff(gold,pred)": {"care": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "한 달에 250만 원 이상이면 되고 사람 상대 적은 일", "diff(gold,pred)": {}, "wage(gold,pred)": [3000, null]}
+{"method": "finetuned", "text": "몸 쓰는 건 힘들어서 싫고 컴퓨터로 하는 일", "diff(gold,pred)": {"tech": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "사장님처럼 내가 결정하고 책임지는 자리", "diff(gold,pred)": {"leadership": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "외향적이고 말 잘한다는 소리 들어요. 영업 같은 거?", "diff(gold,pred)": {"emotional": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "숫자에 강하고 회사 돈 관리하는 일 관심 있어요", "diff(gold,pred)": {"wage": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "혼자 조용히 뭔가 만드는 일, 예술 쪽이면 더 좋고", "diff(gold,pred)": {"hands_on": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "팀장 같은 건 싫고 기술 전문가로 크고 싶어요", "diff(gold,pred)": {"growth": [1, 0], "leadership": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "finetuned", "text": "사람 돌보는 건 자신 없고 야외에서 몸 쓰는 일", "diff(gold,pred)": {"people": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "사람 덜 만나고 야근 적은 일", "diff(gold,pred)": {"hours": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "손님 응대하다가 멘탈 나가는 건 이제 그만하고 싶어요", "diff(gold,pred)": {"people": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "리더 같은 건 부담스럽고 그냥 맡은 일 조용히 하고 싶어요", "diff(gold,pred)": {"people": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "기계 만지고 고치는 거 좋아하는데 전망 있는 분야였으면", "diff(gold,pred)": {"tech": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "정년까지 다닐 수 있고 워라밸 좋은 곳", "diff(gold,pred)": {"hours": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "디자인 감각 살리면서 간섭 덜 받는 일", "diff(gold,pred)": {"creativity": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "상담이나 심리 쪽으로 사람 돕고 싶어요", "diff(gold,pred)": {"people": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "야근해도 괜찮으니까 돈 많이 주는 데", "diff(gold,pred)": {"hours": [1, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "음악이나 영상 쪽 일 하고 싶은데 잘릴 걱정은 없었으면", "diff(gold,pred)": {"creativity": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "주 4일 근무 가능한 곳", "diff(gold,pred)": {"hours": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "어르신들 돕는 복지 쪽 일, 사무실보다 현장이 좋아요", "diff(gold,pred)": {"people": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "통계랑 논리적인 문제 푸는 거 좋아하는 내향인", "diff(gold,pred)": {"people": [-1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "애들은 별로 안 좋아해요. 돈 잘 버는 전문직", "diff(gold,pred)": {"people": [0, -1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "저녁 있는 삶 + 감정노동 X", "diff(gold,pred)": {"hours": [-1, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "사진 찍고 편집하는 거 좋아함", "diff(gold,pred)": {"creativity": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "돈 욕심은 없어요 그냥 사람들 도우면서 살고 싶어요", "diff(gold,pred)": {"people": [0, 1]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "혼자 조용히 뭔가 만드는 일, 예술 쪽이면 더 좋고", "diff(gold,pred)": {"creativity": [0, 1], "hands_on": [1, 0]}, "wage(gold,pred)": [null, null]}
+{"method": "llm:gemini-3.5-flash-lite", "text": "팀장 같은 건 싫고 기술 전문가로 크고 싶어요", "diff(gold,pred)": {"growth": [1, 0], "tech": [1, 0]}, "wage(gold,pred)": [null, null]}

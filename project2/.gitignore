@@ -1,0 +1,7 @@
+# 공공누리 제4유형(변경금지) 원자료와 그로부터 만든 직업 표: 스크립트로 다시 만든다
+raw/
+work/jobs.csv
+# 파인튜닝 가중치(약 420MB)와 LLM 예측 캐시
+work/parser_model/
+work/pred_*.jsonl
+work/*.log

@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+openpyxl
+torch  # CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers
+google-genai

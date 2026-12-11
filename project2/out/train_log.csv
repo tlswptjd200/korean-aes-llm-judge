@@ -1,0 +1,2 @@
+epoch,train_loss,dev_slot_f1,dev_exact,sec
+1,0.6301,0.9131,0.730,2053
